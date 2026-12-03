@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+TriplePointCFrozenRowFrame compiled: exit 0; SHA256 FFA8B9BC5E87D533C8A57AF6B2034E395274A3B7678AFBADDAF055E8DAC94D8D
+Fresh import: exit 0; audited public declarations: 9
+'TriplePointC.FrozenRow.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FrozenRow.graph_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FrozenRow.merger_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FrozenRow.merger_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FrozenRow.incoming_common_drift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FrozenRow.transverse_jumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FrozenRow.cubic_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FrozenRow.outgoing_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FrozenRow.corrected_incoming_patch' depends on axioms: [propext, Classical.choice, Quot.sound]

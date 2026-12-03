@@ -1,0 +1,13 @@
+Lean module: TriplePointCBlowupSource
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: AED290D2F15F6F73FE5F8DE853A9F32F86F86ECCCCB7DA0EB2213EF3BD784970
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 6
+Dependency TriplePointCBlowupBound.lean SHA256: 365F4633581F27191AF85F6AB7AA13A2EDB4774D6A6FAF754AD9E2632BFF836D
+'TriplePointC.sourcePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.reactionSources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.rescaledReactionSources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.reaction_source_neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.selected_blowup_source_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.selected_blowup_source_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]

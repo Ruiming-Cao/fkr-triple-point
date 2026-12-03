@@ -1,0 +1,22 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+TriplePointCFanSideSelection compiled: exit 0; SHA256 A3D0938F8CD7B14423105A714E87C95361AE539D5A6F41BEB6BBBA03E5E8B8D9
+TriplePointCIncomingSideReadout compiled: exit 0; SHA256 EE76B8A8800BDAE0803C66106365609455121AE24C7B1AE7430B273D1F821267
+TriplePointCScaleReadout compiled: exit 0; SHA256 E9E2ECFD228AB6A5E3CE3CCC0E35992A0C117E4528BB89A805F68E7C0BAB2105
+Fresh import: exit 0; audited public declarations: 17
+'TriplePointC.FanSideSelection.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanSideSelection.fixed_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanSideSelection.fixed_side_of_allowed_tangents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.IncomingSideReadout.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.IncomingSideReadout.longitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.IncomingSideReadout.step_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.IncomingSideReadout.mirror_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.IncomingSideReadout.strict_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.IncomingSideReadout.angularPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.IncomingSideReadout.angularPair_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.IncomingSideReadout.angularPair_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ScaleReadout.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ScaleReadout.window_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ScaleReadout.readout_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ScaleReadout.clipped_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ScaleReadout.two_ray_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ScaleReadout.endpoint_determinants' depends on axioms: [propext, Classical.choice, Quot.sound]

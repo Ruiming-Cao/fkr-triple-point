@@ -1,0 +1,10 @@
+Lean module: TriplePointCWindowVariance
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: B1D5AE29254A49ED482D1C4DC0E50E88703B74F936E1055362A39EBE21137CA1
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 3
+Dependency TriplePointCModel.lean SHA256: E28CE4798ED28DABAA1C54120A420A27B7DDF3DD8CCE67D4517C3DE3422582DC
+'TriplePointC.window_variance_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.window_variance_with_leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.window_variance_bounds_and_equality' depends on axioms: [propext, Classical.choice, Quot.sound]

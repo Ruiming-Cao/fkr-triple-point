@@ -1,0 +1,12 @@
+Lean module: TriplePointShockGap
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: DC7E6F84939CC4BCF83F6162D73B9E9A1A076B9C57EED8F135D2AB1F57E358B4
+Dependency TriplePoint.lean SHA256: 4074F8AA4699941765BD56C4DD68F0E2583B46D0F8D06F6B14E6908027C76ACD
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 5
+'TriplePoint.lipschitz_path_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePoint.lipschitz_weighted_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePoint.two_shock_weighted_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePoint.lipschitz_gap_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePoint.lipschitz_gap_no_second_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+Lean module: TriplePointCConeArea
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 3FECCAF20027CECEC486B77EA38DC627380CDCA8BFC375CC2AB6D5C981952519
+Dependency TriplePointCConeGreen.lean SHA256: 55873F06546BA583182D5F7EC279D78E716D19AB24B88A5C5B1FED0F91FFA9D8
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 6
+'TriplePointC.Profile.physicalCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.measurableSet_physicalCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.physicalCone_integral_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.physicalCone_area_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.physicalCone_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.physicalCone_area_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

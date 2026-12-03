@@ -1,0 +1,15 @@
+Lean module: TriplePointCDilationTransfer
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 8EB2A18640EEE237999FCC630CA4449C2C0328167FF90CC95EAC8B0652384B1C
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 7
+Dependency TriplePointC.lean SHA256: DE2B6E49C4998414AF80B608C7DF1C9CB372A510994076901ED8D689DCF4707E
+Dependency TriplePointCProfileValue.lean SHA256: D8BF65BE7225E5F98E304BF223F23D64F00300635A2EA5E277ACD3FA1D218134
+'TriplePointC.dilationEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.isCompact_dilationEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.volume_map_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.integrableOn_dilate_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.dilation_error_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.velocity_converges_locally_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.configuration_velocity_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]

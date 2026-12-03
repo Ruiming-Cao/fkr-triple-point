@@ -1,0 +1,15 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+TriplePointCThinPulseBalance compiled: exit 0; SHA256 0501F12F6F352792AD8690B5250737C58349ED90D211D548EB25DB2C9939AD1E
+TriplePointCRowMerger compiled: exit 0; SHA256 7BE4ADCCDE67D58C3AC4A093299B86C4C3AE05C5B84618079C1716DC53473EE9
+Fresh import: exit 0; audited public declarations: 11
+'TriplePointC.ThinPulse.pullback_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ThinPulse.pullback_second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ThinPulse.scaled_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ThinPulse.relative_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.RowMerger.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.RowMerger.action_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.RowMerger.unique_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.RowMerger.crossing_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.RowMerger.meet_of_end_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.RowMerger.perturbed_path_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.RowMerger.triple_value_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source and fresh import: exit 0. SHA256 9BF5599EDDB60BF96E00888C2D93360BB855790B61BAE6F7EC172FD0E248D564
+'TriplePointC.CoreJacobian.three_point_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CoreJacobian.entry_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

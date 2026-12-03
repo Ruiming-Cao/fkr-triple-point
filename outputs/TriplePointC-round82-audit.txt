@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+TriplePointCInnerCauchyJet compiled: exit 0; SHA256 769CEA54D26ABBDB2BABD574DE2C4181DD43BDC63CDC47A76B45D5901DD60BF4
+Fresh import: exit 0; audited public declarations: 5
+'TriplePointC.InnerCauchyJet.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.InnerCauchyJet.normal_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.InnerCauchyJet.first_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.InnerCauchyJet.triangular_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.InnerCauchyJet.local_quadratic_separation' depends on axioms: [propext, Classical.choice, Quot.sound]

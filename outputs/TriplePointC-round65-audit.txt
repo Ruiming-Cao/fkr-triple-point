@@ -1,0 +1,16 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+TriplePointCCurvatureCost compiled: exit 0; SHA256 63305684E04B077C9A0DEC52F0AD554B307DBA2B48901444DBE3B83CBE05BEE1
+TriplePointCFanCurvature compiled: exit 0; SHA256 ACFFCD736E26AF1315CA85E230FFE38582EE39C1D93D4FA3FD6952971D1FC916
+TriplePointCCurvatureDiagnostic compiled: exit 0; SHA256 0E32F1624C77B5B997548D8BEF2897A6E3574B24623596852D72AA6958AB533D
+Fresh import: exit 0; audited public declarations: 11
+'TriplePointC.CurvatureCost.radial_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurvatureCost.positive_increment_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurvatureCost.integrated_increment_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurvatureCost.energy_tendsto_top_of_weak_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.FanCurvature.transverse_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.FanCurvature.configuration_transverse_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.FanCurvature.incoming_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.FanCurvature.angular_integral_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurvatureDiagnostic.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurvatureDiagnostic.physical_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurvatureDiagnostic.all_scales_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

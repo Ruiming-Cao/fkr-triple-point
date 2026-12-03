@@ -1,0 +1,12 @@
+Lean module: TriplePointCPotentialCrossing
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 88CFE0BD45FA280ACFB056DF50BB4B6B9FF8889AE2108F57759F5FC9CA640DCA
+Dependency TriplePointCScaleCrossing.lean SHA256: 210B7926F628C799D7FDADDEA279BF68B0B52482640E47C6C745B57642D86939
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 5
+'TriplePointC.potential_crossing_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.potential_interior_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.potential_ordered_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.potential_interior_cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.potential_time_smoothing_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]

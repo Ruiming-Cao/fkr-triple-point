@@ -1,0 +1,11 @@
+Lean 4.19.0
+Compilation: exit 0, zero diagnostics
+Fresh import and seven axiom checks: exit 0
+Source SHA256: 8F5FB8F2CBE4A117A8ACBEFFE7E5D93F423A013583AC8C789F929219B7A678BA
+'TriplePointC.AugmentedRigidity.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.AugmentedRigidity.Compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.AugmentedRigidity.compatible_same_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.AugmentedRigidity.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.AugmentedRigidity.mix_same_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.AugmentedRigidity.Laminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.AugmentedRigidity.finite_laminate_velocity_pure' depends on axioms: [propext, Classical.choice, Quot.sound]

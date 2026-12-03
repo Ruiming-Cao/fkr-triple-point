@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+TriplePointCCurlAnchor compiled: exit 0; SHA256 941AAA9F3B9460BE41C73EA97FBBFD616447F404F40605B2BF3840E524883863
+Fresh import: exit 0; audited public declarations: 6
+'TriplePointC.CurlAnchor.test_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurlAnchor.connector_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurlAnchor.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurlAnchor.weak_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurlAnchor.two_flow_anchor_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CurlAnchor.target_tendsto_of_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]

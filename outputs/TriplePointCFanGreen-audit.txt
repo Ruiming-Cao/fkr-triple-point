@@ -1,0 +1,12 @@
+Lean module: TriplePointCFanGreen
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: A88E111DE2C43273FC1B538D5991927FDC53D62CEECCC84A4BFED64603B4300C
+Dependency TriplePointCPhysicalGreen.lean SHA256: B0A3093029085FE873642CE529B1E1AFD01738D98888E81C0157DAC064B6CB10
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 5
+'TriplePointC.Profile.fanNormalFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.fan_normal_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.Configuration.inFanWedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.Configuration.fan_on_open_slope_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.Configuration.fanCone_green' depends on axioms: [propext, Classical.choice, Quot.sound]

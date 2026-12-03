@@ -1,0 +1,15 @@
+Lean module: TriplePointCGraphEnergyTrace
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 27BB5EE0463B4F9142D86C15902F13D9B22753A21748D82FF0619D7CD1951C90
+Dependency TriplePointCMomentCompactness.lean SHA256: B569F9AE3470F28310DB15B05ABD24BEDFAC5CB03C913CDDC62BA39571FFA9C5
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 8
+'TriplePointC.ac_energy_le_mean_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ac_energy_uniform_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.row_graph_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.moving_graph_trace_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.graph_slab_triangular_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.moving_graph_uniform_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.graph_slab_test_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.local_hamilton_energy_jet' depends on axioms: [propext, Classical.choice, Quot.sound]

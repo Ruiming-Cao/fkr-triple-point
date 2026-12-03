@@ -1,0 +1,14 @@
+Lean module: TriplePointCAnchoredDefect
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: CD95C52FEB0D8DF925D91DA67ED4148DAE42FD8FC175933B0FA8B9B7AE998759
+Dependency TriplePointCMomentCompactness.lean SHA256: B569F9AE3470F28310DB15B05ABD24BEDFAC5CB03C913CDDC62BA39571FFA9C5
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 7
+'TriplePointC.transverseRightPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.transverse_right_primitive_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.potential_transverse_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.transverse_anchored_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.anchored_defect_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.anchored_scalar_l2_from_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.anchored_young_two_errors' depends on axioms: [propext, Classical.choice, Quot.sound]

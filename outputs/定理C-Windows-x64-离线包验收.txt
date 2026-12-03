@@ -1,0 +1,44 @@
+定理 C 第 67 轮 Windows x64 离线开发包验收
+
+验收操作：从最终 ZIP 解压到含中文与空格的新目录，清空原 Lean 环境变量，限制 PATH 为系统目录。编译 7 个项目基线模块，单独审计 assemble；在解压目录新增 AgentResumeTest.lean，引入历史模块 TriplePointCScaleReadout，再由独立 Lean 进程导入新增定理。所有这些命令退出码均为 0。
+包中 outputs/ 共 81 个项目 Lean 模块，本次实际编译覆盖基线、指定历史模块和新增测试。FinalConjecture 仍待证。
+分发副本的 SHA256 与验收归档一致。
+
+contents.log
+ZIP CRC: OK, 29146 unique entries. Compressed 1234040937 bytes, extracted 3756908881 bytes.
+All 313 original research source, script, note and audit files byte-identical; 81 Lean modules under outputs/.
+Revisions: mathlib and all 8 transitive dependency checkouts matched original lockfile.
+SHA256: 62ba36c786743927f76570753b0c2dca6c11361920c17870e4dc1e61b07d4205
+
+baseline.log
+Compiling TriplePointCModel.lean
+Compiling TriplePointCThinPulseBalance.lean
+Compiling TriplePointCGeometry.lean
+Compiling TriplePointCProfile.lean
+Compiling TriplePointC.lean
+Compiling TriplePointCRowMerger.lean
+Compiling TriplePointCOpenProblems67.lean
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Build succeeded: TriplePointCThinPulseBalance, TriplePointCRowMerger, TriplePointCOpenProblems67
+
+audit.log
+'TriplePointC.OpenProblems67.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+TriplePointC.FinalConjecture : Prop
+
+resume.log
+Compiling TriplePointCScaleReadout.lean
+Compiling AgentResumeTest.lean
+TriplePointC.ScaleReadout.two_ray_moments (x y a b : ℝ) (hxy : x < y) (ha : 0 < a) (hb : 0 < b) :
+  let m₀ := a + b;
+  let m₁ := a * x + b * y;
+  let m₂ := a * x ^ 2 + b * y ^ 2;
+  let m₃ := a * x ^ 3 + b * y ^ 3;
+  let D := m₀ * m₂ - m₁ ^ 2;
+  0 < D ∧ (m₀ * m₃ - m₁ * m₂) / D = x + y ∧ (m₁ * m₃ - m₂ ^ 2) / D = x * y
+'offline_handoff_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Build succeeded: AgentResumeTest
+
+import-new.log
+offline_handoff_witness {d : TriplePointC.Data} {T : ℝ} (h : TriplePointC.OpenProblems67.SelectedData d T) :
+  ∃ W, TriplePointC.IsSelected d T W

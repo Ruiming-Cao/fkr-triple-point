@@ -1,0 +1,12 @@
+Lean module: TriplePointCProfileValue
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: D8BF65BE7225E5F98E304BF223F23D64F00300635A2EA5E277ACD3FA1D218134
+Dependency TriplePointCProfile.lean SHA256: EA1F970B8EFF52459686EC29D92A243AAF248FF52802B81B38DC59BEB6FF9D88
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 5
+'TriplePointC.Profile.Configuration.measurable_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.Configuration.value_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.Configuration.value_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.Configuration.allowed_of_weakEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.Configuration.integrableOn_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]

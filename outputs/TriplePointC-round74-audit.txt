@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+TriplePointCFanOrder compiled: exit 0; SHA256 C6949132EBF2440521C73001F1583B53D8B1F0F09FD47285C93F7E6BE5F35B2E
+Fresh import: exit 0; audited public declarations: 10
+'TriplePointC.FanOrder.fan_longitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanOrder.homogeneous_partials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanOrder.reduced_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanOrder.scalar_of_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanOrder.reconstructed_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanOrder.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanOrder.factor_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanOrder.weighted_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanOrder.sonic_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanOrder.edge_adjustment' depends on axioms: [propext, Classical.choice, Quot.sound]

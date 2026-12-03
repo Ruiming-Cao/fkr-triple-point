@@ -1,0 +1,11 @@
+Lean module: TriplePointCIncomingIdentification
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: D2747D75ABAD72E4F2643D58ADAE045B4299303C1B3314C72E5E97F5B0018337
+Dependency TriplePointCFourthRoot.lean SHA256: 4845BC95AD5D0329570DBD479DF316AFD87CBA113346982CEFFF3840B66D18F6
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 4
+'TriplePointC.Profile.fourth_residual_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.configuration_fourth_root_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.configuration_eq_of_incoming_observables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.configuration_eq_of_exterior_observables' depends on axioms: [propext, Classical.choice, Quot.sound]

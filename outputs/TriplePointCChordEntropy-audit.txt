@@ -1,0 +1,13 @@
+Lean module: TriplePointCChordEntropy
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: D916E05C529AD0E804C276286D84EDBC2D653A2EBEFB5FDC045E13DCC0288548
+Dependency TriplePointCModel.lean SHA256: E28CE4798ED28DABAA1C54120A420A27B7DDF3DD8CCE67D4517C3DE3422582DC
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 6
+'TriplePointC.chordEntropyGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.chord_flux_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.chord_entropy_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.strict_chord_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.two_state_entropy_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.quadratic_variance_balance' depends on axioms: [propext, Classical.choice, Quot.sound]

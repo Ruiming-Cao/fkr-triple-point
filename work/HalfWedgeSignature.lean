@@ -1,0 +1,3 @@
+import TriplePointCHalfWedgeGreen
+#print axioms TriplePointC.Profile.halfWedge_green
+#print axioms TriplePointC.Profile.constant_fullPlane_green

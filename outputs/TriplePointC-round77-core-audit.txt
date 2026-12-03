@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Compiled and imported in separate processes. Exit codes 0.
+Source SHA256 
+F1C541DDB337325F446BF8261247B887C9E68DCD0EF52AB842B2179959BDC897
+'TriplePointC.SoftMinCore.outer_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.SoftMinCore.physical_outer_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.SoftMinCore.vertex_coefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

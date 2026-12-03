@@ -1,0 +1,12 @@
+Lean module: TriplePointCScaleCrossing
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 210B7926F628C799D7FDADDEA279BF68B0B52482640E47C6C745B57642D86939
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 6
+'TriplePointC.ScaleCrossing.clusterSet' does not depend on any axioms
+'TriplePointC.ScaleCrossing.clusterSet_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ScaleCrossing.compact_hits_cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ScaleCrossing.crossing_probe_hits_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ScaleCrossing.nearby_level_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ScaleCrossing.contrast_forces_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]

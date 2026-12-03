@@ -1,0 +1,9 @@
+Lean module: TriplePointCFourthRoot
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 4845BC95AD5D0329570DBD479DF316AFD87CBA113346982CEFFF3840B66D18F6
+Dependency TriplePointCConfigurationBuild.lean SHA256: B96D364CC78512CC3AECA0C5AA1AEA3231B207518C272CE5D464323E24EDBACD
+Compiled module: exit 0
+Fresh import: exit 0
+'TriplePointC.Profile.fourthResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.fourth_root_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.configuration_from_incoming_roots' depends on axioms: [propext, Classical.choice, Quot.sound]

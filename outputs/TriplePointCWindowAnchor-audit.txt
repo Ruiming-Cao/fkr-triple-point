@@ -1,0 +1,12 @@
+Lean module: TriplePointCWindowAnchor
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 2EF408B5158505B55CE386FA739727196AED310D93CC27C0991B429E730E7E0F
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 5
+Dependency TriplePointCWindowVariance.lean SHA256: B1D5AE29254A49ED482D1C4DC0E50E88703B74F936E1055362A39EBE21137CA1
+'TriplePointC.window_anchor_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.independent_window_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.window_strong_of_mean_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.longitudinal_interval_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.window_pair_oscillation' depends on axioms: [propext, Classical.choice, Quot.sound]

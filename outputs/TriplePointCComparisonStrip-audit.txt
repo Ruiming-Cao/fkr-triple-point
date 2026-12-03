@@ -1,0 +1,15 @@
+Lean module: TriplePointCComparisonStrip
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 24880F274BD6A87BAEDF60813E2002DBB146C97A9E265DC7F8A2F0AD606D83F4
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 9
+'TriplePointC.ComparisonStrip.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ComparisonStrip.coefficient_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ComparisonStrip.threshold_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ComparisonStrip.initial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ComparisonStrip.net_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ComparisonStrip.slab_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ComparisonStrip.transverse_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ComparisonStrip.bounded_family_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ComparisonStrip.bounded_family_slab' depends on axioms: [propext, Classical.choice, Quot.sound]

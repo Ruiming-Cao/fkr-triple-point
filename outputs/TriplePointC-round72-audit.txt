@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+TriplePointCProgressFan compiled: exit 0; SHA256 7DAC85E745F8DF8DD6C7E41DD9C7C4BECD63ED35B453A2A9DA3BE687CC3ACE69
+Fresh import: exit 0; audited public declarations: 8
+'TriplePointC.ProgressFan.progress_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ProgressFan.edge_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ProgressFan.normalization_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ProgressFan.active_rate_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ProgressFan.active_rate_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ProgressFan.strict_rate_second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ProgressFan.geometric_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ProgressFan.exceeds_upper_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

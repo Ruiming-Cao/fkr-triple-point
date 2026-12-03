@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source and fresh import: exit 0. SHA256 3D5EF291F0C541320C9464B90D70478683ECF96C1FEC48E196149AC229C136D1
+'TriplePointC.ResonantCore.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ResonantCore.resonant_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ResonantCore.resonant_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ResonantCore.transported_energy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

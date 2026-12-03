@@ -1,0 +1,17 @@
+Lean module: TriplePointCAffineCommutation
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 5FC8ECD5440B05C25B46A6004253B869AA0A95B5C8CA44EDBB42C745ECF11B1E
+Dependency TriplePointCEntropyFlux.lean SHA256: 0022D93CD4174FF983B0C8B13304E4660D3F6245867B64CE19FA95C1CA9943D2
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 9
+'TriplePointC.affine_physical_flux_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.burgersCommutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.burgers_commutator_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.affine_physical_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.finite_zero_commutator_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.probability_zero_commutator_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.max_velocity_vertex_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.reduced_moment_cofactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.transverse_moment_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Additional fresh process: 3 numerical specialization tests passed (nonzero-frame momentum, Burgers quartic, sharp vertex determinant).

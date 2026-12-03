@@ -1,0 +1,15 @@
+Lean module: TriplePointCFluxAtomWindow
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: F68418B163E83B0F8492643A8AA12207A777A993D0897EDC9D410FFAABFEF687
+Dependency TriplePointCModel.lean SHA256: E28CE4798ED28DABAA1C54120A420A27B7DDF3DD8CCE67D4517C3DE3422582DC
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 8
+'TriplePointC.fluxAtomWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.flux_atom_window_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.flux_window_recovers_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.flux_window_iterated_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.flux_window_resolving_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.flux_window_unresolved_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.graph_two_entropy_defects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.increment_potential_flux_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]

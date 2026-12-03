@@ -1,0 +1,20 @@
+Lean module: TriplePointCFanEdgeTrace
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: DCA9B45B276FEAD17F0EAA16D74CB320EE580E721C92B3E96673845168DF901D
+Dependency TriplePointCFanCommutation.lean SHA256: 2A9FE766911B4A5CFECC9E6360EED371EF47C6E21C5038A673AA8D3C7AE0EE20
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 11
+'TriplePointC.fanEdgeConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fanEdgeMomentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fanEdgeEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fan_edge_normal_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fan_edge_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fan_edge_longitudinal_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fan_edge_full_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fan_edge_physical_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fan_adjoint_weight_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fan_adjoint_riccati_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fan_adjoint_entire_line_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Dependency TriplePoint.lean SHA256: 4074F8AA4699941765BD56C4DD68F0E2583B46D0F8D06F6B14E6908027C76ACD
+Additional process: opposite transverse traces at the sonic edge satisfy both conservation conditions and give positive mean relative entropy flux.

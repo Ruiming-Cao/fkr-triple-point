@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+TriplePointCPlateauInverse compiled: exit 0; SHA256 4E210189E247AECD1AFCE566B84B9662F38B74378A21C9D428D19FDD5593BAE4
+Fresh import: exit 0; audited public declarations: 9
+'TriplePointC.PlateauInverse.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.PlateauInverse.secant_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.PlateauInverse.exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.PlateauInverse.gapFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.PlateauInverse.exposure_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.PlateauInverse.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.PlateauInverse.rowObservable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.PlateauInverse.row_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.PlateauInverse.interface_error' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+TriplePointCFanSensitivity compiled: exit 0; SHA256 2EE327886110A53479BCBBDA24625E383C34655C81C63BD61928A864A1E287AB
+Fresh import: exit 0; audited public declarations: 7
+'TriplePointC.FanSensitivity.modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanSensitivity.modes_ray_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanSensitivity.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanSensitivity.reflection_to_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanSensitivity.reflection_solvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanSensitivity.endpoint_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.FanSensitivity.unique_endpoint_adjustment' depends on axioms: [propext, Classical.choice, Quot.sound]

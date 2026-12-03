@@ -1,0 +1,11 @@
+Lean module: TriplePointCConfigurationBuild
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: B96D364CC78512CC3AECA0C5AA1AEA3231B207518C272CE5D464323E24EDBACD
+Dependency TriplePointCFanStrength.lean SHA256: D4F476A10CB1C73F914561BE6D3F1E035247D8C88D5A45B9FBA8ED93324CDD3D
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 4
+'TriplePointC.Profile.phaseMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.shockDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.angularState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.Profile.configuration_from_root_closure' depends on axioms: [propext, Classical.choice, Quot.sound]

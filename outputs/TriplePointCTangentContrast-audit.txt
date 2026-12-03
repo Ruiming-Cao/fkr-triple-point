@@ -1,0 +1,11 @@
+Lean module: TriplePointCTangentContrast
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 2C83BA2654F9435CEC12B31533E333D9BB57BC9C4B4B8864203887E550B1E106
+Dependency TriplePointC.lean SHA256: DE2B6E49C4998414AF80B608C7DF1C9CB372A510994076901ED8D689DCF4707E
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 4
+'TriplePointC.trace_region_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.two_region_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.tangent_observable_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.fixed_center_observable_nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+Lean module: TriplePointContactTails
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: D4AA3461857521D2AA6F7D02D2A07309D662CAF99166A5C7A9A748AF76F43920
+Dependency TriplePoint.lean SHA256: 4074F8AA4699941765BD56C4DD68F0E2583B46D0F8D06F6B14E6908027C76ACD
+Compiled TriplePointContactTails.lean: exit 0
+Fresh import: exit 0
+Audited declarations: 3
+'TriplePoint.branch_partner_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePoint.weighted_branch_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePoint.contact_translation_of_uniform_tails' depends on axioms: [propext, Classical.choice, Quot.sound]

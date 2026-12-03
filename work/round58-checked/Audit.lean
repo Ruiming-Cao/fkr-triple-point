@@ -1,0 +1,25 @@
+import TriplePointCAllowedFamily
+#print axioms TriplePointC.Profile.Configuration.layer_pos
+#print axioms TriplePointC.Profile.Configuration.layer_neg
+#print axioms TriplePointC.Profile.plane_test_component_integrable
+#print axioms TriplePointC.Profile.fanFluxDx
+#print axioms TriplePointC.Profile.fanFluxDy
+#print axioms TriplePointC.Profile.fanFluxC1
+#print axioms TriplePointC.Profile.fanFluxPrimitive
+#print axioms TriplePointC.Profile.fanFluxDx_eq
+#print axioms TriplePointC.Profile.fanFluxFTC
+#print axioms TriplePointC.Profile.halfWedgeTerm
+#print axioms TriplePointC.Profile.fanWedgeAlgebra
+#print axioms TriplePointC.Profile.halfWedge
+#print axioms TriplePointC.Profile.constant_fullPlane_green
+#print axioms TriplePointC.Profile.halfWedge_green
+#print axioms TriplePointC.Profile.integrable_layer_pairing
+#print axioms TriplePointC.Profile.global_layer_component
+#print axioms TriplePointC.Profile.half_layer_closed_ae_open
+#print axioms TriplePointC.Profile.rayTest
+#print axioms TriplePointC.Profile.Configuration.global_fluxPairing
+#print axioms TriplePointC.Profile.Configuration.weakEntropy_value
+#print axioms TriplePointC.Profile.Configuration.allowed_stationary
+#print axioms TriplePointC.Profile.allowed_iff_configuration_ae
+#print axioms TriplePointC.Profile.Configuration.entropy_cubic_rays
+#print axioms TriplePointC.Profile.unique_allowed_configuration_from_roots

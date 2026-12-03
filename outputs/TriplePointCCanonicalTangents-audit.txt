@@ -1,0 +1,12 @@
+Lean module: TriplePointCCanonicalTangents
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: 9BE24E4DF54BD4F241408D2A9BFB793CA5C6D1F5628C57BA9E46ECDEC4483D86
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 4
+Dependency TriplePointC.lean SHA256: DE2B6E49C4998414AF80B608C7DF1C9CB372A510994076901ED8D689DCF4707E
+Dependency TriplePointCAllowedFamily.lean SHA256: 2B879D28BD8A962F85036EE9875B1CDB326BABED442C760020B2CBFFF4B3DBBA
+'TriplePointC.velocity_converges_locally_congr_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.canonical_subsequence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.CanonicalTangentConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.finalConjecture_iff_canonical_tangents' depends on axioms: [propext, Classical.choice, Quot.sound]

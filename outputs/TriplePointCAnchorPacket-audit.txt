@@ -1,0 +1,4 @@
+'TriplePointC.AnchorPacket.packet_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.AnchorPacket.transverse_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.AnchorPacket.two_point_gauge_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.AnchorPacket.plateau_gauge_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

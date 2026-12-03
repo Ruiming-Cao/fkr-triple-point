@@ -1,0 +1,9 @@
+Lean: Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Compiled TriplePointCModel.lean exit 0, SHA256 E28CE4798ED28DABAA1C54120A420A27B7DDF3DD8CCE67D4517C3DE3422582DC
+Compiled TriplePointCGeometry.lean exit 0, SHA256 4D6C6F30B3E60711DC551BB434FC19B00CE58A31FAA13B34592C8C49EB4B5538
+Compiled TriplePointCProfile.lean exit 0, SHA256 EA1F970B8EFF52459686EC29D92A243AAF248FF52802B81B38DC59BEB6FF9D88
+Compiled TriplePointC.lean exit 0, SHA256 DE2B6E49C4998414AF80B608C7DF1C9CB372A510994076901ED8D689DCF4707E
+Independent import and semantic checks: exit 0
+TriplePointC.FinalConjecture : Prop
+'TriplePointC.FinalConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+Lean module: TriplePointCSheetGap
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Source SHA256: B0CBF5ECEC3C211BAA2EE0544EB3DE8AA6C83F7C8E00DA5C37A99E25CD0E52C1
+Dependency TriplePointCShockDirections.lean SHA256: 47948EDE90C871057FC29AA05085A6250102A7DD75A55946B5F4443E72FC829B
+Compiled module: exit 0
+Fresh import: exit 0
+Audited declarations: 9
+'TriplePointC.graphSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.graphMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.regular_sheet_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.graph_gap_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.graph_contact_of_integrated_jumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.OnRegularSheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.GraphTraceVelocities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.regular_sheets_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriplePointC.ordered_contact_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
