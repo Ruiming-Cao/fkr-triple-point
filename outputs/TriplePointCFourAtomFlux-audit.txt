@@ -1,9 +1,0 @@
-Lean 4.19.0
-Compilation: exit 0, zero diagnostics
-Fresh import and five axiom checks: exit 0
-Source SHA256: 366EFE19D7B2F170D39AD6CDA3F6D6009DF91A39A53B5C815F3F953A26696F1A
-'TriplePointC.Profile.fourAtomMean' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.Profile.fourAtomFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.Profile.fourAtom_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.Profile.fourAtom_moving_fluxes' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.Profile.fourAtom_widths' depends on axioms: [propext, Classical.choice, Quot.sound]

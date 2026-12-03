@@ -1,8 +1,0 @@
-Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
-TriplePointCSteadyBranchEntropy compiled: exit 0; SHA256 FD6C2F85A87CE328FE1F98CC263ABA62FE5188E9590112F86C16F47F9381CE15
-Fresh import: exit 0; audited public declarations: 5
-'TriplePointC.SteadyBranch.physical_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.SteadyBranch.physical_shock_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.SteadyBranch.reduced_entropy_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.SteadyBranch.physical_entropy_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.SteadyBranch.smooth_entropy_source' depends on axioms: [propext, Classical.choice, Quot.sound]

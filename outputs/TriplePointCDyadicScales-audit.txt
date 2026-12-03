@@ -1,9 +1,0 @@
-Lean 4.19.0
-Compilation: exit 0, zero diagnostics
-Fresh import and five axiom checks: exit 0
-Source SHA256: 1CA807EBEEA532BFF8070199BB54BE1A4EBB1CD90FE71EFB0B8C5015461F15D2
-'TriplePointC.dyadicScale' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.dyadicScale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.tendsto_dyadicScale_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.exists_dyadic_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.exists_dyadic_factor_subseq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,9 +1,0 @@
-Lean module: TriplePointCTransverseCorner
-Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
-Source SHA256: DD9ED779CAAF5D79B9678DFE989C38103F6B0C16FAD6DC1305A13D50F24DB905
-Compiled module: exit 0
-Fresh import: exit 0
-Audited declarations: 3
-'TriplePointC.TransverseCorner.corner_of_one_sided_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.TransverseCorner.late_shock_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.TransverseCorner.late_shock_strip_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

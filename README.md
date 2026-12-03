@@ -1,49 +1,87 @@
 # Triple-wave encounters in the Faria-Kasimov-Rosales model
 
-**Conjecture C remains open.** This repository collects the derivations, counterexamples, Lean sources, and audit records through round 82 for a specified two-dimensional reactive channel. Faria, Kasimov, and Rosales supply the underlying weakly nonlinear model. The choice of data, solution class, and blow-up statement below belongs to this project. [Model paper](https://arxiv.org/abs/1407.8466) / [Mathematical statement and Lean correspondence](outputs/%E5%AE%9A%E7%90%86C-%E5%AE%8C%E6%95%B4%E8%A1%A8%E8%BF%B0%E4%B8%8ELean%E8%AF%AD%E4%B9%89%E6%A0%B8%E9%AA%8C.md)
+**Conjecture C is open.** Can the evolution of a weakly nonlinear reactive flow produce an interior shock encounter whose velocity field, viewed at successively smaller scales, has three compressive shocks and a rarefaction fan? This repository gives a precise statement in Lean, proves component results, and identifies the hypotheses still needed for a proof.
 
-## The statement to prove
+Faria, Kasimov, and Rosales derived the underlying model and reported triple-point-like structures behind the leading shock. They left the nature of those structures open. Conjecture C asks an existence question for a specified channel, class of initial data, and selection rule. It would establish a mechanism in that problem. Identifying the structure in a particular numerical image would require additional evidence. [FKR paper](https://arxiv.org/abs/1407.8466)
 
-Find one admissible datum $d$ and one time $T>0$ for which at least one vanishing-viscosity solution exists. For **every** selected solution $W$ for that same pair, find an interior encounter $p$ in the active reaction layer and a velocity $c$ of its common edge. Fix $W,p,c$. For **every** positive sequence of scales tending to zero, some strictly increasing subsequence of the moving-frame blow-ups of both velocities must converge strongly in local space-time $L^1$ to an allowed profile. The profile is stationary in that frame and contains three compressive shocks (incident, reflected, and Mach stem) and a rarefaction fan of positive opening angle. The subsequence and profile may depend on the scale sequence. [FinalConjecture](outputs/TriplePointC.lean) / [IsSelected](outputs/TriplePointCModel.lean) / [Encounter](outputs/TriplePointCGeometry.lean) / [Allowed](outputs/TriplePointCProfile.lean)
+## The model and the initial data
 
-## Results available for reuse
+Write the flow as $(u,v,\lambda)$, where $u,v$ are the longitudinal and transverse velocities and $\lambda$ is the reaction progress. The channel is $\mathbb R\times(0,20)$, with zero normal velocity at the walls and an upstream state at rest. In the normalization used here the equations are
 
-| Result | What a contributor can use | Extent of the result |
+$$
+u_t+(u^2/2)_x+v_y=-\lambda_x/2+\nu u_{xx},\qquad v_x=u_y,\qquad \lambda_x=-R(u,\lambda).
+$$
+
+The model fixes the heat-release parameter at $12/5$, the activation parameter at $25/18$, and the ignition threshold at $\sqrt{12/5}\,u+(12/5)\lambda=1$. The planar ZND profile is normalized to have unit half-reaction length. An admissible initial velocity is a planar profile plus the gradient of a smooth potential supported behind the leading shock, inside the channel. The definition bounds the longitudinal perturbation and requires genuine transverse dependence. Initial progress satisfies the reaction equation on each longitudinal row. [Model, rate law, and admissible data](outputs/TriplePointCModel.lean)
+
+There are two limits. First, positive longitudinal viscosities $\nu_j$ tend to zero for a **fixed datum**. A selected inviscid flow satisfies the weak equations, traces and entropy inequality, and is the strong local limit of all three components along one such sequence. Second, for a **fixed selected flow**, a space-time scale $r$ tends to zero about an encounter. This second limit classifies the two velocities. Reaction progress locates the active layer. [Selection rule](outputs/TriplePointCModel.lean) / [Velocity blow-up and convergence](outputs/TriplePointC.lean)
+
+## What the conjecture requires
+
+1. Find one admissible datum $d$ and one time $T>0$ with at least one selected flow.
+2. For **each** selected flow $W$ for this pair, find a point $p$ in the active reaction layer and a velocity $c$ of the common edge of two compressive shock sheets. The event includes traces on the sheets and a neighborhood with positive reaction rate and progress bounded away from zero and one. [Encounter](outputs/TriplePointCGeometry.lean)
+3. Fix that $W,p,c$. For **every** sequence of positive scales tending to zero, extract a subsequence on which the velocity pair, evaluated in the translating frame, converges strongly in local space-time $L^1$ to an allowed profile. The subsequence and profile may depend on the scale sequence. [FinalConjecture](outputs/TriplePointC.lean)
+
+An allowed profile is almost everywhere stationary in the moving frame and spatially homogeneous of degree zero. Its angular description has four states, two incoming compressive jumps (1-2 and 2-3), an outgoing compressive jump (1-4), and a nonconstant centered rarefaction fan (3-4) with positive opening angle. The formal definition fixes jump and entropy conditions and the cyclic ordering of the rays and fan edges. This specifies the geometry behind the physical description of an incident shock, reflected shock, and Mach stem. [Configuration and Allowed](outputs/TriplePointCProfile.lean)
+
+## Results to build on
+
+| Lean result | Mathematical content and scope |
+|---|---|
+| [Blow-up source](outputs/TriplePointCBlowupSource.lean), `selected_blowup_source_vanishes` | For a selected solution at an interior point, the rescaled reaction source tends strongly to zero in local $L^1$ along positive scales tending to zero. The conclusion concerns the source term. Velocity compactness is a separate proof obligation. |
+| [Fan strength](outputs/TriplePointCFanStrength.lean), `outgoing_slope_negative` | Every configuration in the formalized class has strictly negative outgoing slope parameter $b_{14}$. To apply this to a limit of the actual flow, one must establish membership in that class. |
+| [Section correction](outputs/TriplePointCInnerCauchyJet.lean), `first_correction` | Under the stated matching and equation hypotheses on the entry section, the difference of the second normal derivatives of longitudinal velocity equals the template's momentum residual. The same file derives a local quadratic separation under remainder bounds. |
+| [Core Jacobian](outputs/TriplePointCCoreJacobian.lean), `three_point_det` and `entry_rank` | For three states the covariance determinant equals the product of the normalized weights times the squared determinant of the consecutive jump vectors. With positive weights and jump amplitudes and distinct slopes, the entry determinant is strictly positive. |
+
+The associated local analytical constructions motivate the last two modules. Existence on a common analytic neighborhood and matching the core to distant incoming and outgoing waves require estimates beyond these Lean statements. In particular, the source tree contains no proof that an admissible full-channel datum generates the required section traces.
+
+## Where to continue
+
+The theorem `TriplePointC.OpenProblems67.assemble` gives a sufficient route to the conjecture. Its arguments preserve the dependence on the datum, the selected solution, and the encounter. [Assembly theorem and predicate definitions](outputs/TriplePointCOpenProblems67.lean)
+
+| Obligation | A concrete next step | Deliverable |
 |---|---|---|
-| [Round 64](outputs/%E6%96%B0%E7%AC%AC64%E8%BD%AE-%E6%A8%AA%E9%80%9F%E5%BC%BA%E6%94%B6%E6%95%9B%E7%9A%84%E6%B5%8B%E5%BA%A6%E9%80%9A%E9%87%8F%E5%88%A4%E6%8D%AE.md) and [round 66](outputs/%E6%96%B0%E7%AC%AC66%E8%BD%AE-%E5%9B%BA%E5%AE%9A%E4%BA%A4%E7%82%B9%E7%9A%84%E6%89%87%E4%BE%A7%E4%B8%8E%E4%BA%94%E4%B8%AA%E9%80%9F%E5%BA%A6%E8%A7%82%E6%B5%8B.md) | A sufficient flux criterion for transverse velocity compactness and velocity observations that distinguish candidate profiles | The required uniform estimates still have to be established for the selected solution at the proposed encounter. |
-| [Round 67](outputs/%E6%96%B0%E7%AC%AC67%E8%BD%AE-%E5%8F%8D%E5%BA%94%E8%A1%8C%E8%A7%A3%E4%B8%AD%E4%B8%A4%E9%81%93%E6%BF%80%E6%B3%A2%E7%9A%84%E5%B9%B6%E5%90%88.md) | Merger of two compressive shocks in one-dimensional reactive rows | The rows give candidate locations and times. The effect of the two-dimensional transverse flux on the shock surfaces and their traces remains open. |
-| [Round 75](outputs/%E6%96%B0%E7%AC%AC75%E8%BD%AE-%E7%B2%BE%E7%A1%AE%E5%B1%80%E9%83%A8%E7%A8%B3%E6%80%81%E4%BA%A4%E6%B1%87%E4%B8%8E%E6%9C%89%E9%99%90%E9%98%B6%E5%8C%B9%E9%85%8D.md) | A local steady weak entropy solution with an encounter and an outgoing tangent configuration | The BV existence argument and nonlinear outer-branch induction are written proofs. Lean checks mode sensitivities and the entropy transformation. |
-| [Round 77](outputs/%E6%96%B0%E7%AC%AC77%E8%BD%AE-%E5%85%B1%E7%94%A8%E4%B8%AD%E5%A4%AE%E5%8A%BF%E7%9A%84%E5%8F%8C%E5%85%A5%E5%B0%84%E9%BB%8F%E6%80%A7%E5%B1%82.md) and [round 81](outputs/%E6%96%B0%E7%AC%AC81%E8%BD%AE-%E9%BB%8F%E6%80%A7%E6%A0%B8%E5%BF%83%E7%9A%84%E5%BC%B1%E6%B5%8B%E8%AF%95%E5%88%86%E7%A6%BB%E4%B8%8E%E4%B8%89%E6%94%AF%E5%88%9A%E6%80%A7.md) | A two-layer incoming template and an obstruction caused by its momentum residual | These give a test for proposed corrections in the viscous core. |
-| [Round 82](outputs/%E6%96%B0%E7%AC%AC82%E8%BD%AE-%E8%B7%A8%E8%BF%87%E4%BA%A4%E7%82%B9%E7%9A%84%E7%B2%BE%E7%A1%AE%E6%B4%BB%E8%B7%83%E9%BB%8F%E6%80%A7%E5%86%85%E5%B1%82.md) | A written construction of an exact local positive-viscosity core crossing the encounter, with lateral matching on a short longitudinal strip | Analytic existence, the common neighborhood, the weak-jump expansion, and lateral matching are written arguments. Lean checks the normal reduction, section correction, quadratic separation, and rank algebra. [Section audit](outputs/TriplePointC-round82-audit.txt) / [Rank audit](outputs/TriplePointC-round82-rank-audit.txt) |
+| Construct a selected flow | Establish a common time interval covering the candidate encounter. Obtain viscosity-independent longitudinal amplitude and translation estimates, pass to one viscosity subsequence, and recover the initial and boundary traces. | `SelectedData d T` for one admissible pair. |
+| Locate an encounter in each selected flow | On the local-core route, extend the core to a section with separated incoming layers and bound the matching error uniformly in viscosity. Then establish outgoing matching and show how admissible data generate the traces. | For each selected $W$, witnesses $p,c$ satisfying the interior and `Geometry.Encounter` conditions. |
+| Prove velocity compactness at that encounter | Control the longitudinal velocity on arbitrary scale sequences and obtain simultaneous compactness for the transverse velocity, for example using localized measure-flux bounds. | `CompactAt W p c`. |
+| Classify the limits | Prove stationarity and spatial homogeneity, identify the angular states, and verify the jump, fan-opening and weak entropy conditions. | `ClassifiedAt W p c` for the **same** $W,p,c$. |
 
-## How to continue the proof
+A counterexample to a proposed local estimate can rule out that proof route. Refuting the existential conjecture itself requires excluding every admissible datum and time horizon.
 
-Start with the conditional theorem `TriplePointC.OpenProblems67.assemble`. Its hypotheses specify four sufficient proof obligations and preserve the dependence on the datum, solution, and encounter. [Lean interface](outputs/TriplePointCOpenProblems67.lean) / [Original task notes](outputs/%E5%AE%9A%E7%90%86C-%E7%AC%AC67%E8%BD%AE%E5%BE%85%E8%AF%81%E5%91%BD%E9%A2%98%E6%B8%85%E5%8D%95.md)
+## Build and check the code
 
-1. **Produce a selected solution on a common time interval.** One starting point is the round 67 datum. Establish existence up to a time beyond the proposed merger, with viscosity-independent longitudinal amplitude and translation bounds on that interval. To deliver `SelectedData d T`, pass to a single viscosity subsequence for both velocities and the reaction progress, then verify the traces, walls, upstream state, equations, and entropy condition.
-2. **Prove an encounter for every selected solution.** A local task from round 82 is to extend the core longitudinally to separated incoming layers and to the outgoing shock and fan. A separate task is to show how admissible full-channel initial and boundary data generate the section traces. The deliverable for each $W$ is a point and edge velocity satisfying `Geometry.Encounter`, including an active reaction neighborhood, compressive traces, and a common edge of two shock sheets.
-3. **Obtain strong compactness of both rescaled velocities.** Fix the $W,p,c$ from the second task. Prove `CompactAt W p c`, for example by establishing longitudinal compactness and the round 64 measure-flux bounds for the transverse velocity. The scale in this step tends to zero *after* the vanishing-viscosity solution has been selected.
-4. **Identify the limits.** For this same $W,p,c$, use the round 66 observations to test candidates and verify stationarity, homogeneity, three nondegenerate jumps, a positive fan angle, and the weak entropy conditions. Proving `ClassifiedAt W p c` for every strong limit supplies the classification hypothesis of `assemble`.
-
-For a new lemma, record its hypotheses, the Lean declaration (if formalized), and a command that checks it. For a counterexample, specify whether it eliminates a proposed estimate, a candidate encounter, or every admissible witness to the conjecture.
-
-## Reproducing the Lean checks
-
-Install Git and elan, then run the following commands from the repository root. The toolchain pins Lean 4.19.0. The Lake manifest pins mathlib at `c44e0c8ee63ca166450922a373c7409c5d26b00b` and records its dependencies. The first download requires network access.
+Install Git and elan. Clone the repository and enter it:
 
 ```sh
-lake exe cache get
-lake build +TriplePointCOpenProblems67 +TriplePointCInnerCauchyJet +TriplePointCCoreJacobian
-lake env lean work/round82-checked/Audit.lean
-lake env lean work/round82-rank-checked/Audit.lean
+git clone https://github.com/Ruiming-Cao/fkr-triple-point.git
+cd fkr-triple-point
 ```
 
-The second command imports the conjecture through the assembly module and builds the two round 82 modules. The last two commands print axiom dependencies for five and two declarations respectively. The recorded dependencies are `propext`, `Classical.choice`, and `Quot.sound`. For all 100 research modules under `outputs/`, use `lake build`.
+Create the local toolchain selector in the repository root. On Windows PowerShell:
 
-**Release verification.** Six modules were recompiled with the installed Windows toolchain and pinned dependencies: `TriplePointCModel`, `TriplePointCGeometry`, `TriplePointCProfile`, `TriplePointC`, `TriplePointCInnerCauchyJet`, and `TriplePointCCoreJacobian`. Independent Lean processes imported the rebuilt round 82 modules and checked all seven declarations. A clean online build of all 100 modules remains unverified.
+```powershell
+Set-Content -Encoding ascii lean-toolchain 'leanprover/lean4:v4.19.0'
+```
 
-## Repository contents
+On Linux or macOS:
 
-- [Research outputs](outputs/) contains 100 Lean source files, 141 Markdown notes, 86 text records, one SVG, and two round 67 handoff archives. The original notes are in Chinese. Round 68 through round 82 materials are available directly in this directory.
-- [Supporting work](work/) contains audit sources, auxiliary calculations, and historical Windows scripts. The historical scripts refer to paths on the original machine. Use the root Lake project for a new checkout.
-- The [historical index](%E5%AF%B9%E8%AF%9D%E6%96%87%E4%BB%B6%E7%B4%A2%E5%BC%95.md) and [round 67 handoff guide](outputs/%E5%AE%9A%E7%90%86C-Agent%E6%B4%BE%E5%B7%A5%E8%AF%B4%E6%98%8E.md) document earlier work assignments.
+```sh
+echo 'leanprover/lean4:v4.19.0' > lean-toolchain
+```
+
+Then run these commands on any platform. The Lean [Lake configuration](lakefile.lean) pins mathlib to commit `c44e0c8ee63ca166450922a373c7409c5d26b00b`. Lake generates the manifest and build directory locally. Initial dependency and cache downloads require network access.
+
+```sh
+lake update
+lake exe cache get
+lake build +TriplePointCOpenProblems67 +TriplePointCInnerCauchyJet +TriplePointCCoreJacobian
+lake env lean checks/OpenProblems67Audit.lean
+lake env lean checks/InnerCauchyJetAudit.lean
+lake env lean checks/CoreJacobianAudit.lean
+```
+
+The first audit prints axiom dependencies for the assembly interface. The section and rank audits cover five and two declarations respectively. Independent checks of the assembly theorem and these seven declarations reported only `propext`, `Classical.choice`, and `Quot.sound`. The assembly theorem still takes mathematical hypotheses as arguments.
+
+The default target, `lake build`, covers all 100 research modules in [outputs/](outputs/). The [checks/](checks/) directory contains separate Lean files for inspecting axiom dependencies and checking interfaces. Build the imported modules before running an individual check with `lake env lean`. The assembly and core entry points have been checked on Windows with Lean 4.19.0 and the pinned dependencies. A clean online build of the full library remains unverified.
+
+For a contribution, identify the obligation it advances and state its hypotheses explicitly. Place new mathematical modules in `outputs/`, add their names to the library roots in `lakefile.lean`, and provide a build command and an axiom check for the new theorem.

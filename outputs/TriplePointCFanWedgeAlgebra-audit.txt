@@ -1,6 +1,0 @@
-Lean 4.19.0
-Compilation: exit 0, zero diagnostics
-Fresh import and axiom audit: exit 0
-Source SHA256: 9C8E6F3BAD255BE2651378273BA3A59AD247A398F0372D6B211ABA3A5012753E
-'TriplePointC.Profile.halfWedgeTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.Profile.fanWedgeAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]

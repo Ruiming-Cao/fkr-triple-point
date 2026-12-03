@@ -1,9 +1,0 @@
-Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
-TriplePointCCrossingKernel compiled: exit 0; SHA256 24B1E787E270E49BBAC3D56DB7C0213E5F275C45E5117A666F513CC0DDD3D989
-Fresh import: exit 0; audited public declarations: 6
-'TriplePointC.CrossingKernel.step_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.CrossingKernel.one_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.CrossingKernel.calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.CrossingKernel.distinct_jumps_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.CrossingKernel.crossing_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.CrossingKernel.crossing_excess' depends on axioms: [propext, Classical.choice, Quot.sound]

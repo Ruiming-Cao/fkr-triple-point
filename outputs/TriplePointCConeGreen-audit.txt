@@ -1,9 +1,0 @@
-Lean module: TriplePointCConeGreen
-Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
-Source SHA256: 55873F06546BA583182D5F7EC279D78E716D19AB24B88A5C5B1FED0F91FFA9D8
-Dependency TriplePointCEntropyFlux.lean SHA256: 0022D93CD4174FF983B0C8B13304E4660D3F6245867B64CE19FA95C1CA9943D2
-Compiled module: exit 0
-Fresh import: exit 0
-Audited declarations: 2
-'TriplePointC.Profile.rectangle_slice_green' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.Profile.cone_sector_green' depends on axioms: [propext, Classical.choice, Quot.sound]

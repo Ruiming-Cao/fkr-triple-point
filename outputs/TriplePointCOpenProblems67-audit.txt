@@ -1,7 +1,0 @@
-Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
-TriplePointCOpenProblems67 compiled: exit 0; SHA256 E752C237564853DB98D887E0A7E94B38A1EA9B54427322ECF15096BAA6124450
-Fresh import: exit 0; audited public declarations: 4
-'TriplePointC.OpenProblems67.SelectedData' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.OpenProblems67.CompactAt' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.OpenProblems67.ClassifiedAt' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TriplePointC.OpenProblems67.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
