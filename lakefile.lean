@@ -36,4 +36,11 @@ require mathlib from git
     `TriplePointCThreeStateCoupling, `TriplePointCTiltedLaminate, `TriplePointCTransverseCorner,
     `TriplePointCTwoStateFlux, `TriplePointCWeakDefectCost, `TriplePointCWeakDiscontinuity, `TriplePointCWindowAnchor,
     `TriplePointCWindowMomentum, `TriplePointCWindowVariance, `TriplePointFluxControl, `TriplePointPhaseRigidity,
-    `TriplePointShockGap]
+    `TriplePointShockGap,
+    `TriplePointCIncomingSeparation,
+    `TriplePointCLogisticScattering,
+    `TriplePointCMiddleTransmission,
+    `TriplePointCOuterTraceProjection,
+    `TriplePointCOuterWing,
+    `TriplePointCSteadyFrozenSpectrum,
+    `TriplePointCSymmetricEntryThreshold]

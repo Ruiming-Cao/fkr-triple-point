@@ -35,6 +35,16 @@ An allowed profile is almost everywhere stationary in the moving frame and spati
 
 The associated local analytical constructions motivate the last two modules. Existence on a common analytic neighborhood and matching the core to distant incoming and outgoing waves require estimates beyond these Lean statements. In particular, the source tree contains no proof that an admissible full-channel datum generates the required section traces.
 
+## Incoming-layer matching and mode transmission
+
+For the prescribed analytic section trace and a fixed sufficiently small symmetric jump, the local analysis gives three results.
+
+- A finite-rectangle obstruction rules out continuation across the entire transverse strip. A narrower branch through the 23 exterior can still match the isolated 23 layer. The obstruction concerns this prescribed trace.
+- On that branch, when the normalized distance $(X-a)/\log(1/\nu)$ stays strictly below $2/[g_d(1-\Delta h_0)]$, the nominal 12 window approaches the middle constant state at growing sections. Here $g_d$ is the largest discrete exterior growth rate, $\Delta=1/\ell-1/k$, $h_0=\ell\sqrt{q_2}/(\ell+\sqrt{q_2})$, and $q_2=C-u_2$. The limiting longitudinal velocity error is at least half the jump if the window contains the target layer center. Matching at the bound or beyond remains open.
+- In the frozen 23 layer, each regular growing exterior mode transmits with a strictly positive coefficient into the slowest central spatial mode. The fastest second-order viscosity variation for the prescribed trace retains that component, including tied discrete frequencies and a frequency at the continuous maximum. Its nonlinear evolution remains a proof obligation for matching at later sections.
+
+[Incoming separation](outputs/TriplePointCIncomingSeparation.lean) and the [symmetric threshold](outputs/TriplePointCSymmetricEntryThreshold.lean) formalize the geometry of separating the entry windows. The [frozen spectrum](outputs/TriplePointCSteadyFrozenSpectrum.lean), [outer trace projection](outputs/TriplePointCOuterTraceProjection.lean), [outer wing](outputs/TriplePointCOuterWing.lean), and [middle transmission](outputs/TriplePointCMiddleTransmission.lean) modules verify supporting algebraic estimates. The [logistic scattering module](outputs/TriplePointCLogisticScattering.lean) proves the cubic split, the end-state dispersion identity, and the Frobenius recurrence. The continuation bounds, Gamma-function connection coefficient, and trace noncancellation are analytical results outside the current Lean formalization.
+
 ## Where to continue
 
 The theorem `TriplePointC.OpenProblems67.assemble` gives a sufficient route to the conjecture. Its arguments preserve the dependence on the datum, the selected solution, and the encounter. [Assembly theorem and predicate definitions](outputs/TriplePointCOpenProblems67.lean)
@@ -74,7 +84,7 @@ Then run these commands on any platform. The Lean [Lake configuration](lakefile.
 ```sh
 lake update
 lake exe cache get
-lake build +TriplePointCOpenProblems67 +TriplePointCInnerCauchyJet +TriplePointCCoreJacobian
+lake build +TriplePointCOpenProblems67 +TriplePointCInnerCauchyJet +TriplePointCCoreJacobian +TriplePointCMiddleTransmission +TriplePointCLogisticScattering
 lake env lean checks/OpenProblems67Audit.lean
 lake env lean checks/InnerCauchyJetAudit.lean
 lake env lean checks/CoreJacobianAudit.lean
@@ -82,6 +92,6 @@ lake env lean checks/CoreJacobianAudit.lean
 
 The first audit prints axiom dependencies for the assembly interface. The section and rank audits cover five and two declarations respectively. Independent checks of the assembly theorem and these seven declarations reported only `propext`, `Classical.choice`, and `Quot.sound`. The assembly theorem still takes mathematical hypotheses as arguments.
 
-The default target, `lake build`, covers all 100 research modules in [outputs/](outputs/). The [checks/](checks/) directory contains separate Lean files for inspecting axiom dependencies and checking interfaces. Build the imported modules before running an individual check with `lake env lean`. The assembly and core entry points have been checked on Windows with Lean 4.19.0 and the pinned dependencies. A clean online build of the full library remains unverified.
+The default target, `lake build`, covers all 107 research modules in [outputs/](outputs/). The [checks/](checks/) directory contains separate Lean files for inspecting axiom dependencies and checking interfaces. Build the imported modules before running an individual check with `lake env lean`. The assembly and core entry points have been checked on Windows with Lean 4.19.0 and the pinned dependencies. A clean online build of the full library remains unverified.
 
 For a contribution, identify the obligation it advances and state its hypotheses explicitly. Place new mathematical modules in `outputs/`, add their names to the library roots in `lakefile.lean`, and provide a build command and an axiom check for the new theorem.
